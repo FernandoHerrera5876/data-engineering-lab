@@ -11,3 +11,20 @@
 ```bash
     docker load -i <nombre del archivo.tar>
 ```
+
+# Tipos de 
+
+- Lista -> []
+- Tupla -> ()
+- Diccionario: { clave: valor }
+- SET = {"id_alumno"} -> Conjunto
+
+Tomar dos listas de Columnas -> Convertir a un set -> Comprobar A-B B-A
+
+Un set es una colección donde:
+1. No importa el orden.
+2. No se permiten duplicados.
+3. Son útiles para responder preguntas de pretenencia:
+    - ¿Está esto?
+    - ¿Qué sobra?
+    - Qué falta? 
